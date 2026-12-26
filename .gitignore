@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# Fichiers generes et documents du TP1
+dist/
+staging/
+production/
+captures/
+incident.log
+*.docx
+*.pdf
+COMPTE_RENDU.md
